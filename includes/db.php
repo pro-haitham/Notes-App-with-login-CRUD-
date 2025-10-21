@@ -3,7 +3,7 @@
 $servername = "localhost"; //XAMPP MySQL rubs lovally
 $username = "root"; //default username in XAMPP
 $password = ""; //default password is empty
-$dbname = "login_demo"; //The name of the database we created
+$dbname = "notes_app_db"; //The name of the database we created
 
 
 //Our connection
